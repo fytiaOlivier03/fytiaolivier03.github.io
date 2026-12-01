@@ -43,4 +43,4 @@ Le formulaire appelle une fonction serverless Vercel dans `api/contact.js`. Le s
 
 ## Contact
 
-Le formulaire transmet les messages à `fytiaolivier@gmail.com` via Resend. Dans **Vercel → Project Settings → Environment Variables**, configurez `RESEND_API_KEY` et `RESEND_FROM_EMAIL`, puis redéployez le projet. L’adresse d’expédition doit être vérifiée dans Resend. Ne mettez jamais la clé API dans le code ou dans le dépôt. Cette fonction ne s’exécute pas sur GitHub Pages.
+Le formulaire transmet les messages à `fytiaolivier@gmail.com` via Resend. Dans **Vercel → Project Settings → Environment Variables**, configurez `RESEND_API_KEY` et `RESEND_FROM_EMAIL`, puis redéployez le projet. L’adresse d’expédition doit être vérifiée dans Resend. Ne mettez jamais la clé API dans le code ou dans le dépôt. Cette fonction ne s’exécute pas sur GitHub Pages.# fytiaolivier03.github.io
